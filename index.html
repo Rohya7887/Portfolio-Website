@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rohan Niungare Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth; /* Smooth scroll on link click */
+    }
+    body {
+      background-color: rgb(0, 0, 33);
+      color: white;
+      font-family: "Poppins", sans-serif;
+      line-height: 1.6;
+    }
+    nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 80px;
+      background-color: rgb(10, 11, 71);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      display: flex;
+    }
+    nav ul li {
+      list-style: none;
+      margin: 0 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: rgb(101, 101, 174);
+    }
+    main hr {
+      border: 0;
+      background: #9c97f1;
+      height: 1.2px;
+      margin: 60px 84px;
+    }
+    .firstSection {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 100px 20px;
+      flex-wrap: wrap;
+    }
+    .firstSection > div {
+      max-width: 400px;
+    }
+    .leftSection {
+      font-size: 2.5rem;
+    }
+    .rightSection img {
+      width: 100%;
+      border-radius: 20px;
+      max-width: 400px;
+    }
+    .purple {
+      color: rgb(139, 76, 197);
+    }
+    #element {
+      color: rgb(136, 136, 231);
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: rgb(139, 76, 197);
+    }
+    .projects {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: rgb(10, 11, 71);
+      padding: 20px;
+      border-radius: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    }
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: rgb(136, 136, 231);
+    }
+    .project-card p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+    .contact {
+      max-width: 600px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .contact p {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgb(10, 11, 71);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="left">Rohan Niungare Portfolio</div>
+      <div class="right">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="firstSection">
+      <div class="leftSection">
+        Hi, I am <span class="purple">Rohan</span><br>
+        <span id="element"></span>
+      </div>
+      <div class="rightSection">
+        <img src="bhai.png" alt="Rohan Niungare photo" />
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <h2 class="section-title">My Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Library Management System</h3>
+          <p>Node.js, Express.js, MySQL, EJS with CRUD operations & sessions.</p>
+        </div>
+        <div class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p>Responsive site with animations using HTML, CSS, JS.</p>
+        </div>
+        <div class="project-card">
+          <h3>Weather App</h3>
+          <p>Weather forecast using JavaScript and OpenWeather API.</p>
+        </div>
+       
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <p>Email: Niungarerohan9@gmail.com</p>
+      <p>Phone: +91 8180873966</p>
+      <p>Location: Pune, Maharashtra</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Rohan Niungare. All rights reserved.
+  </footer>
+
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Backend Developer', 'Web Designer'],
+      typeSpeed: 50,
+      backSpeed: 50,
+      loop: true
+    });
+  </script>
+</body>
+</html>
